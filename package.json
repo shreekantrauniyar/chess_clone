@@ -1,12 +1,19 @@
 {
   "name": "chess_clone",
   "version": "1.0.0",
-  "description": "",
+  "description": "Real-time multiplayer chess game built with Node.js, Express, Socket.io and Chess.js",
   "main": "app.js",
   "scripts": {
+    "start": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "chess",
+    "multiplayer",
+    "socket.io",
+    "express",
+    "nodejs"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
